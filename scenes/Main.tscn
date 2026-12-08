@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d0qnnsfiktbqs"]
+
+[ext_resource type="PackedScene" uid="uid://n4sflkd6vbci" path="res://scenes/note.tscn" id="1_elqb8"]
+[ext_resource type="Texture2D" uid="uid://beej88qge6smv" path="res://textures/up note.png" id="2_rarhs"]
+[ext_resource type="PackedScene" uid="uid://dlgtveh6l8ui8" path="res://scenes/despawner.tscn" id="2_rvslj"]
+[ext_resource type="PackedScene" uid="uid://m51rbc36ydqs" path="res://scenes/trigger.tscn" id="3_0bbpv"]
+
+[node name="Node2D" type="Node2D" unique_id=469580850]
+
+[node name="StaticBody2D" parent="." unique_id=752025134 instance=ExtResource("1_elqb8")]
+position = Vector2(198, 56)
+texture = ExtResource("2_rarhs")
+speed = 100.0
+note_type = "up"
+
+[node name="Area2D" parent="." unique_id=885933231 instance=ExtResource("2_rvslj")]
+position = Vector2(565, 787)
+
+[node name="GameManager" type="Node" parent="." unique_id=902799049]
+
+[node name="Node2D" parent="." unique_id=775984544 instance=ExtResource("3_0bbpv")]
+position = Vector2(185, 606)

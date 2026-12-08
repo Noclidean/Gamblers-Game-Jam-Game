@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://n4sflkd6vbci"]
+
+[ext_resource type="Script" uid="uid://bs4gtrg2jatdq" path="res://scripts/note.gd" id="1_1bnk6"]
+[ext_resource type="Texture2D" uid="uid://drsf1obk2w3q6" path="res://textures/notexture.png" id="1_doocs"]
+[ext_resource type="Script" uid="uid://bk5htpb0x66lv" path="res://scripts/notescore.gd" id="3_43c4j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rjae"]
+size = Vector2(64, 64)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=1377821982]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_1bnk6")
+
+[node name="NoteTexture" type="Sprite2D" parent="." unique_id=1936245055]
+unique_name_in_owner = true
+texture = ExtResource("1_doocs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=306321823]
+shape = SubResource("RectangleShape2D_6rjae")
+
+[node name="Decent" type="Area2D" parent="." unique_id=1170670659]
+unique_name_in_owner = true
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_43c4j")
+score_type = "Decent"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Decent" unique_id=1274823063]
+shape = SubResource("RectangleShape2D_6rjae")
+
+[node name="Good" type="Area2D" parent="." unique_id=329864990]
+unique_name_in_owner = true
+scale = Vector2(0.16000001, 0.16000001)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_43c4j")
+score_type = "Good"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Good" unique_id=1460356744]
+scale = Vector2(3.88, 3.88)
+shape = SubResource("RectangleShape2D_6rjae")
+
+[node name="Really good" type="Area2D" parent="." unique_id=148455976]
+unique_name_in_owner = true
+scale = Vector2(0.4, 0.4)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_43c4j")
+score_type = "Really Good"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Really good" unique_id=736198079]
+shape = SubResource("RectangleShape2D_6rjae")
+
+[node name="Perfect" type="Area2D" parent="." unique_id=482126815]
+unique_name_in_owner = true
+scale = Vector2(0.1, 0.1)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_43c4j")
+score_type = "Perfect"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Perfect" unique_id=1151300188]
+shape = SubResource("RectangleShape2D_6rjae")

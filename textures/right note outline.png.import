@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dstn7wm2iahr2"
-path="res://.godot/imported/Saber Red.png-12753f54d0f5900b8ac6f2fafb830ef0.ctex"
+uid="uid://d1bs7lpytg7cf"
+path="res://.godot/imported/right note outline.png-1e94249fcb6d7001474071675d6808e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Saber Red.png"
-dest_files=["res://.godot/imported/Saber Red.png-12753f54d0f5900b8ac6f2fafb830ef0.ctex"]
+source_file="res://textures/right note outline.png"
+dest_files=["res://.godot/imported/right note outline.png-1e94249fcb6d7001474071675d6808e1.ctex"]
 
 [params]
 

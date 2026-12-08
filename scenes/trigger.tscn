@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://m51rbc36ydqs"]
+
+[ext_resource type="Script" uid="uid://dboy0r82j4bmf" path="res://scripts/trigger.gd" id="1_7fap0"]
+[ext_resource type="Texture2D" uid="uid://drsf1obk2w3q6" path="res://textures/notexture.png" id="1_du5ex"]
+[ext_resource type="Script" uid="uid://7qprj6m8n0ap" path="res://scripts/collider.gd" id="3_xh6i1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_727f2"]
+
+[node name="Node2D" type="Node2D" unique_id=775984544]
+script = ExtResource("1_7fap0")
+
+[node name="texture" type="Sprite2D" parent="." unique_id=687813605]
+unique_name_in_owner = true
+texture = ExtResource("1_du5ex")
+
+[node name="Collider" type="Area2D" parent="." unique_id=1352882836]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_xh6i1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collider" unique_id=961026329]
+scale = Vector2(0.285, 0.285)
+shape = SubResource("RectangleShape2D_727f2")

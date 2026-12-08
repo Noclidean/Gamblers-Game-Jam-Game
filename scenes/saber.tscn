@@ -1,20 +1,20 @@
 [gd_scene format=3 uid="uid://di2dpu1sgcoia"]
 
-[ext_resource type="Script" uid="uid://dg0rbq51xyd5p" path="res://saber.gd" id="1_a01i6"]
-[ext_resource type="Texture2D" uid="uid://dstn7wm2iahr2" path="res://Saber Red.png" id="2_jiqpj"]
+[ext_resource type="Script" uid="uid://dg0rbq51xyd5p" path="res://scripts/saber.gd" id="1_xb2ms"]
+[ext_resource type="Texture2D" uid="uid://dstn7wm2iahr2" path="res://textures/Saber Red.png" id="2_vjnfa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6rjae"]
 size = Vector2(4, 16)
 
 [node name="RigidBody2D" type="RigidBody2D" unique_id=1425926869]
 gravity_scale = 0.0
-script = ExtResource("1_a01i6")
+script = ExtResource("1_xb2ms")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=728039403]
 texture_filter = 3
 position = Vector2(0, -32)
 scale = Vector2(4, 4)
-texture = ExtResource("2_jiqpj")
+texture = ExtResource("2_vjnfa")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=643926353]
 position = Vector2(0, -32)
