@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ck5e7gbc4j2r2"]
+
+[ext_resource type="Script" uid="uid://d2t22ts1tbybc" path="res://scripts/key_listener.gd" id="1_7n2se"]
+[ext_resource type="Texture2D" uid="uid://dku1swenxtswb" path="res://textures/spritesheet.png" id="2_64e6d"]
+
+[node name="Key Listener" type="Sprite2D" unique_id=1476179162]
+texture_filter = 3
+texture = ExtResource("2_64e6d")
+region_rect = Rect2(0, 0, 65, 64)
+script = ExtResource("1_7n2se")

@@ -11,5 +11,5 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_body_entered(body: Node2D) -> void:
-	print(body)
 	body.queue_free()
+	Variables.decrease_energy()

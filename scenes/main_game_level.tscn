@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c8sejkog0pgp1"]
+
+[ext_resource type="PackedScene" uid="uid://ck5e7gbc4j2r2" path="res://scenes/key_listener.tscn" id="1_4t15l"]
+
+[node name="MainGameLevel" type="Node2D" unique_id=1033547201]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=274582939]
+
+[node name="KeyListener" parent="." unique_id=1997452758 instance=ExtResource("1_4t15l")]
+position = Vector2(-433, 265)
+hframes = 4
+vframes = 2
+region_rect = Rect2(0, 0, 64, 64)
+key_name = "left"
+
+[node name="Key Listener" parent="." unique_id=1476179162 instance=ExtResource("1_4t15l")]
+position = Vector2(-346, 265)
+hframes = 4
+vframes = 2
+frame = 1
+region_rect = Rect2(64, 0, 64, 64)
+key_name = "down"
+
+[node name="Key Listener2" parent="." unique_id=721596453 instance=ExtResource("1_4t15l")]
+position = Vector2(-253, 265)
+hframes = 4
+vframes = 2
+frame = 2
+region_rect = Rect2(128, 0, 64, 64)
+key_name = "up"
+
+[node name="Key Listener3" parent="." unique_id=326156371 instance=ExtResource("1_4t15l")]
+position = Vector2(-160, 265)
+hframes = 4
+vframes = 2
+frame = 3
+region_rect = Rect2(192, 0, 64, 64)
+key_name = "right"

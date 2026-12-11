@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Game Jam Game (mfg gambling)"
-run/main_scene="uid://d0qnnsfiktbqs"
+run/main_scene="uid://c8sejkog0pgp1"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Variables="*uid://062y47xw7y1n"
 
 [display]
 

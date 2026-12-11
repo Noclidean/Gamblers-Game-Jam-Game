@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://dpscflqhqvli2" path="res://scripts/despawner.gd" id="1_hgi2t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6rjae"]
-size = Vector2(803, 20)
+size = Vector2(1271, 20)
 
-[node name="Area2D" type="Area2D" unique_id=885933231]
+[node name="despawner" type="Area2D" unique_id=885933231]
 script = ExtResource("1_hgi2t")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1051968930]
-position = Vector2(-0.5, 0)
+position = Vector2(0.5, 0)
 shape = SubResource("RectangleShape2D_6rjae")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

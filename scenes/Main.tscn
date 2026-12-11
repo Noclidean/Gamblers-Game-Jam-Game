@@ -1,22 +1,90 @@
 [gd_scene format=3 uid="uid://d0qnnsfiktbqs"]
 
-[ext_resource type="PackedScene" uid="uid://n4sflkd6vbci" path="res://scenes/note.tscn" id="1_elqb8"]
-[ext_resource type="Texture2D" uid="uid://beej88qge6smv" path="res://textures/up note.png" id="2_rarhs"]
+[ext_resource type="Script" uid="uid://bb341qucfv4i6" path="res://scripts/game_manager.gd" id="2_q8u5g"]
 [ext_resource type="PackedScene" uid="uid://dlgtveh6l8ui8" path="res://scenes/despawner.tscn" id="2_rvslj"]
 [ext_resource type="PackedScene" uid="uid://m51rbc36ydqs" path="res://scenes/trigger.tscn" id="3_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://dcgioiydamcbj" path="res://scenes/spawner.tscn" id="4_rarhs"]
+[ext_resource type="Texture2D" uid="uid://beej88qge6smv" path="res://textures/up note.png" id="5_jlsqs"]
+[ext_resource type="Script" uid="uid://gnfoh75tevsw" path="res://scripts/ui.gd" id="5_vcsgt"]
+[ext_resource type="Texture2D" uid="uid://u2edg8153glc" path="res://textures/up note outline.png" id="6_c01mt"]
+[ext_resource type="Texture2D" uid="uid://d1iej13xasx76" path="res://textures/down note.png" id="6_q8u5g"]
+[ext_resource type="Texture2D" uid="uid://01mjv3n3to0s" path="res://textures/down note outline.png" id="8_jlsqs"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rarhs"]
+line_spacing = 0.39
+font_size = 38
 
 [node name="Node2D" type="Node2D" unique_id=469580850]
 
-[node name="StaticBody2D" parent="." unique_id=752025134 instance=ExtResource("1_elqb8")]
-position = Vector2(198, 56)
-texture = ExtResource("2_rarhs")
-speed = 100.0
-note_type = "up"
-
-[node name="Area2D" parent="." unique_id=885933231 instance=ExtResource("2_rvslj")]
-position = Vector2(565, 787)
-
 [node name="GameManager" type="Node" parent="." unique_id=902799049]
+script = ExtResource("2_q8u5g")
 
-[node name="Node2D" parent="." unique_id=775984544 instance=ExtResource("3_0bbpv")]
-position = Vector2(185, 606)
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=76061225]
+script = ExtResource("5_vcsgt")
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=753735553]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Energy" type="ProgressBar" parent="CanvasLayer/Control" unique_id=1215000061]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1092.0
+offset_top = 239.0
+offset_right = 1130.0
+offset_bottom = 594.0
+mouse_filter = 2
+value = 71.38
+fill_mode = 3
+show_percentage = false
+
+[node name="Score" type="Label" parent="CanvasLayer/Control" unique_id=523823384]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 820.0
+offset_top = 43.0
+offset_right = 1089.0
+offset_bottom = 108.0
+text = "Score:"
+
+[node name="Label2" type="Label" parent="CanvasLayer/Control" unique_id=1730413032]
+layout_mode = 0
+offset_left = 1051.0
+offset_top = 265.0
+offset_right = 1113.0
+offset_bottom = 583.0
+text = "E
+N
+E
+R
+G
+Y"
+label_settings = SubResource("LabelSettings_rarhs")
+
+[node name="Spawner" parent="." unique_id=1861955839 instance=ExtResource("4_rarhs")]
+position = Vector2(82, -54)
+timer = 5.0
+type = "up"
+speed = 500.0
+texture = ExtResource("5_jlsqs")
+
+[node name="Spawner2" parent="." unique_id=1941695672 instance=ExtResource("4_rarhs")]
+position = Vector2(198, -54)
+timer = 5.0
+type = "down"
+speed = 500.0
+texture = ExtResource("6_q8u5g")
+
+[node name="despawner" parent="." unique_id=885933231 instance=ExtResource("2_rvslj")]
+position = Vector2(576, 739)
+
+[node name="Trigger" parent="." unique_id=775984544 instance=ExtResource("3_0bbpv")]
+position = Vector2(87, 606)
+type = "up"
+texture = ExtResource("6_c01mt")
+
+[node name="Trigger2" parent="." unique_id=1503514424 instance=ExtResource("3_0bbpv")]
+position = Vector2(192, 605)
+texture = ExtResource("8_jlsqs")
