@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://buyi1ke1162bc"
+path="res://.godot/imported/Flower Man - Toby Fox, Camellia.mp3-fc6fbc4353556d80ea9ea0046b88b956.mp3str"
+
+[deps]
+
+source_file="res://sounds/Flower Man - Toby Fox, Camellia.mp3"
+dest_files=["res://.godot/imported/Flower Man - Toby Fox, Camellia.mp3-fc6fbc4353556d80ea9ea0046b88b956.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

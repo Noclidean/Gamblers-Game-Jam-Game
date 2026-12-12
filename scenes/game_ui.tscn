@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://wgvjxx1tm3gd"]
+
+[ext_resource type="Script" uid="uid://bu5o4faxs7612" path="res://scripts/game_ui.gd" id="1_yubou"]
+
+[node name="GameUI" type="Control" unique_id=809999976]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_yubou")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1098339221]
+
+[node name="ScoreLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=1483160657]
+unique_name_in_owner = true
+offset_left = 29.0
+offset_top = 23.0
+offset_right = 129.0
+offset_bottom = 63.0
+text = "0 pts"
+
+[node name="ComboLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=1280927419]
+unique_name_in_owner = true
+offset_left = 18.0
+offset_top = 99.0
+offset_right = 152.0
+offset_bottom = 139.0
+text = "0X Combo"

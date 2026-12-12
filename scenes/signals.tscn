@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmruool3loach"]
+
+[ext_resource type="Script" uid="uid://d0kskuepkrud5" path="res://scripts/signals.gd" id="1_cpdig"]
+
+[node name="Signals" type="Node2D" unique_id=1182024294]
+script = ExtResource("1_cpdig")
