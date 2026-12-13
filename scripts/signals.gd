@@ -7,3 +7,7 @@ signal ResetCombo()
 
 signal CreateFallingKey(button_name: String)
 signal KeyListenerPress(button_name: String, array_num: int)
+
+signal DecreaseEnergy(ammount: int)
+signal IncreaseEnergy(ammount: int)
+signal EnergyDepleted()

@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://ck5e7gbc4j2r2" path="res://scenes/key_listener.tscn" id="1_4t15l"]
 [ext_resource type="PackedScene" uid="uid://wgvjxx1tm3gd" path="res://scenes/game_ui.tscn" id="2_4t15l"]
 [ext_resource type="PackedScene" uid="uid://djks4o3degt4n" path="res://scenes/level_editor.tscn" id="3_76tbs"]
+[ext_resource type="PackedScene" uid="uid://bwh8bbcly7drd" path="res://scenes/game_manager.tscn" id="4_v3s8w"]
 
 [sub_resource type="Environment" id="Environment_6rjae"]
 background_mode = 3
@@ -45,3 +46,5 @@ key_name = "right"
 environment = SubResource("Environment_6rjae")
 
 [node name="LevelEditor" parent="." unique_id=1961364419 instance=ExtResource("3_76tbs")]
+
+[node name="GameManager" parent="." unique_id=264270461 instance=ExtResource("4_v3s8w")]

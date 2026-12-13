@@ -8,6 +8,8 @@ var falling_key_queue = []
 
 var hit_range: float = 200
 
+var miss_cost = 10
+
 var perfect_press_threshold: float = 30
 var great_press_threshold: float = 50
 var good_press_threshold: float = 80
@@ -22,6 +24,7 @@ func _ready() -> void:
 	Signals.CreateFallingKey.connect(CreateFallingKey)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
+@warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed(key_name):
@@ -36,6 +39,7 @@ func _process(delta: float) -> void:
 			st_inst.SetTextInfo("MISS")
 			st_inst.global_position = global_position + Vector2(30, -20)
 			Signals.ResetCombo.emit()
+			Signals.DecreaseEnergy.emit(miss_cost)
 			
 		if Input.is_action_just_pressed(key_name):
 			var key_to_pop = falling_key_queue.front()
@@ -49,25 +53,34 @@ func _process(delta: float) -> void:
 				if distance_from_pass < perfect_press_threshold:
 					Signals.IncrementScore.emit(perfect_press_score)
 					Signals.IncrementCombo.emit()
+					@warning_ignore("integer_division")
+					Signals.IncreaseEnergy.emit((perfect_press_score/5))
 					press_score_text = "PERFECT"
 				#great
 				elif distance_from_pass < great_press_threshold:
 					Signals.IncrementScore.emit(great_press_score)
 					Signals.IncrementCombo.emit()
+					@warning_ignore("integer_division")
+					Signals.IncreaseEnergy.emit((great_press_score/5))
 					press_score_text = "GREAT"
 				#good
 				elif distance_from_pass < good_press_threshold:
 					Signals.IncrementScore.emit(good_press_score)
 					Signals.IncrementCombo.emit()
+					@warning_ignore("integer_division")
+					Signals.IncreaseEnergy.emit((good_press_score/5))
 					press_score_text = "GOOD"
 				#decent
 				elif distance_from_pass < decent_press_threshold:
 					Signals.IncrementScore.emit(decent_press_score)
 					Signals.IncrementCombo.emit()
+					@warning_ignore("integer_division")
+					Signals.IncreaseEnergy.emit((decent_press_score/5))
 					press_score_text = "DECENT"
 				#miss
 				else:
 					Signals.ResetCombo.emit()
+					Signals.DecreaseEnergy.emit(miss_cost)
 					press_score_text = "MISS"
 				
 				key_to_pop.queue_free()
