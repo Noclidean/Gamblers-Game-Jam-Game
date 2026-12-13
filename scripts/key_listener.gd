@@ -6,6 +6,8 @@ extends Node2D
 
 var falling_key_queue = []
 
+var hit_range: float = 200
+
 var perfect_press_threshold: float = 30
 var great_press_threshold: float = 50
 var good_press_threshold: float = 80
@@ -16,8 +18,14 @@ var great_press_score = 100
 var good_press_score = 50
 var decent_press_score = 20
 
+func _ready() -> void:
+	Signals.CreateFallingKey.connect(CreateFallingKey)
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
+	if Input.is_action_just_pressed(key_name):
+		Signals.KeyListenerPress.emit(key_name, self.frame)
 	
 	if falling_key_queue.size() > 0:
 		if falling_key_queue.front().has_passed:
@@ -30,54 +38,57 @@ func _process(delta: float) -> void:
 			Signals.ResetCombo.emit()
 			
 		if Input.is_action_just_pressed(key_name):
-			var key_to_pop = falling_key_queue.pop_front()
+			var key_to_pop = falling_key_queue.front()
 			
 			var distance_from_pass: int = abs(global_position.y - key_to_pop.global_position.y)
-			print(distance_from_pass)
+			#print(distance_from_pass)
 			var press_score_text: String = ""
-			#perfect
-			if distance_from_pass < perfect_press_threshold:
-				Signals.IncrementScore.emit(perfect_press_score)
-				Signals.IncrementCombo.emit()
-				press_score_text = "PERFECT"
-			#great
-			elif distance_from_pass < great_press_threshold:
-				Signals.IncrementScore.emit(great_press_score)
-				Signals.IncrementCombo.emit()
-				press_score_text = "GREAT"
-			#good
-			elif distance_from_pass < good_press_threshold:
-				Signals.IncrementScore.emit(good_press_score)
-				Signals.IncrementCombo.emit()
-				press_score_text = "GOOD"
-			#decent
-			elif distance_from_pass < decent_press_threshold:
-				Signals.IncrementScore.emit(decent_press_score)
-				Signals.IncrementCombo.emit()
-				press_score_text = "DECENT"
-			#miss
-			else:
-				Signals.ResetCombo.emit()
-				press_score_text = "MISS"
-			
-			key_to_pop.queue_free()
-			
-			var st_inst = score_text.instantiate()
-			get_tree().get_root().call_deferred("add_child", st_inst)
-			st_inst.SetTextInfo(press_score_text)
-			st_inst.global_position = global_position + Vector2(30, -20)
+			if distance_from_pass < hit_range:
+				falling_key_queue.pop_front()
+				#perfect
+				if distance_from_pass < perfect_press_threshold:
+					Signals.IncrementScore.emit(perfect_press_score)
+					Signals.IncrementCombo.emit()
+					press_score_text = "PERFECT"
+				#great
+				elif distance_from_pass < great_press_threshold:
+					Signals.IncrementScore.emit(great_press_score)
+					Signals.IncrementCombo.emit()
+					press_score_text = "GREAT"
+				#good
+				elif distance_from_pass < good_press_threshold:
+					Signals.IncrementScore.emit(good_press_score)
+					Signals.IncrementCombo.emit()
+					press_score_text = "GOOD"
+				#decent
+				elif distance_from_pass < decent_press_threshold:
+					Signals.IncrementScore.emit(decent_press_score)
+					Signals.IncrementCombo.emit()
+					press_score_text = "DECENT"
+				#miss
+				else:
+					Signals.ResetCombo.emit()
+					press_score_text = "MISS"
+				
+				key_to_pop.queue_free()
+				
+				var st_inst = score_text.instantiate()
+				get_tree().get_root().call_deferred("add_child", st_inst)
+				st_inst.SetTextInfo(press_score_text)
+				st_inst.global_position = global_position + Vector2(30, -20)
 	
 
 
-func CreateFallingKey():
-	var fk_inst = falling_key.instantiate()
-	get_tree().get_root().call_deferred("add_child",fk_inst)
-	fk_inst.Setup(position.x, self.frame + 4)
+func CreateFallingKey(button_name: String):
+	if button_name == key_name:
+		var fk_inst = falling_key.instantiate()
+		get_tree().get_root().call_deferred("add_child",fk_inst)
+		fk_inst.Setup(position.x, self.frame + 4)
 	
-	falling_key_queue.append(fk_inst)
+		falling_key_queue.append(fk_inst)
 
 
 func _on_random_spawn_timer_timeout() -> void:
-	CreateFallingKey()
+	#CreateFallingKey()
 	$RandomSpawnTimer.wait_time = randf_range(0.4, 3)
 	$RandomSpawnTimer.start()

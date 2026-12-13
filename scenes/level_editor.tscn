@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://djks4o3degt4n"]
+
+[ext_resource type="Script" uid="uid://btvb2u0f06upp" path="res://scripts/level_editor.gd" id="1_ci1mn"]
+
+[node name="LevelEditor" type="Node2D" unique_id=1961364419]
+script = ExtResource("1_ci1mn")
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1902227392]
+
+[connection signal="finished" from="MusicPlayer" to="." method="_on_music_player_finished"]

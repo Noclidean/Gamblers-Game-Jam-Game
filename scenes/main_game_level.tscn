@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://ck5e7gbc4j2r2" path="res://scenes/key_listener.tscn" id="1_4t15l"]
 [ext_resource type="PackedScene" uid="uid://wgvjxx1tm3gd" path="res://scenes/game_ui.tscn" id="2_4t15l"]
+[ext_resource type="PackedScene" uid="uid://djks4o3degt4n" path="res://scenes/level_editor.tscn" id="3_76tbs"]
 
 [sub_resource type="Environment" id="Environment_6rjae"]
 background_mode = 3
@@ -14,16 +15,12 @@ glow_enabled = true
 [node name="KeyListener" parent="." unique_id=1997452758 instance=ExtResource("1_4t15l")]
 z_index = 1
 position = Vector2(-433, 265)
-hframes = 4
-vframes = 2
 region_rect = Rect2(0, 0, 64, 64)
 key_name = "left"
 
 [node name="Key Listener" parent="." unique_id=1476179162 instance=ExtResource("1_4t15l")]
 z_index = 1
 position = Vector2(-346, 265)
-hframes = 4
-vframes = 2
 frame = 1
 region_rect = Rect2(64, 0, 64, 64)
 key_name = "down"
@@ -31,8 +28,6 @@ key_name = "down"
 [node name="Key Listener2" parent="." unique_id=721596453 instance=ExtResource("1_4t15l")]
 z_index = 1
 position = Vector2(-253, 265)
-hframes = 4
-vframes = 2
 frame = 2
 region_rect = Rect2(128, 0, 64, 64)
 key_name = "up"
@@ -40,8 +35,6 @@ key_name = "up"
 [node name="Key Listener3" parent="." unique_id=326156371 instance=ExtResource("1_4t15l")]
 z_index = 1
 position = Vector2(-160, 265)
-hframes = 4
-vframes = 2
 frame = 3
 region_rect = Rect2(192, 0, 64, 64)
 key_name = "right"
@@ -50,3 +43,5 @@ key_name = "right"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=691704366]
 environment = SubResource("Environment_6rjae")
+
+[node name="LevelEditor" parent="." unique_id=1961364419 instance=ExtResource("3_76tbs")]
