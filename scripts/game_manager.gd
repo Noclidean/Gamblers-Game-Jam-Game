@@ -5,8 +5,10 @@ extends Node
 func _ready() -> void:
 	Signals.EnergyDepleted.connect(EnergyDepleted)
 
-func EnergyDepleted():
-	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+func EnergyDepleted(score: int):
+	Variables.round += 1
+	Variables.money = score
+	get_tree().change_scene_to_file("res://scenes/shop.tscn")
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

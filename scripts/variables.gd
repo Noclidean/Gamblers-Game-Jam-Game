@@ -1,13 +1,18 @@
 extends Node
 
-var energy: float = 100
-var max_energy = 100
-var score: int 
+var money: int = 0
+var range_multiplier = 1
+var note_multiplier = 1
+var score_multiplier = 1
+var loss_multiplier = 1
+var gain_multiplier = 1
 
+var range_upgrade_level = 1
+var note_upgrade_level = 1
+var score_upgrade_level = 1
+var energy_retention_upgrade_level = 1
+var energy_gain_upgrade_level = 1
 
-func add_energy(ammount):
-	energy += ammount
-	energy = clamp(energy, 0, max_energy)
-
-func decrease_energy():
-	pass
+var round = 1
+var level: String = ""
+var current_level_complete = false

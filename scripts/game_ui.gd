@@ -33,6 +33,6 @@ func IncreaseEnergy(ammount):
 	
 func DecreaseEnergy(ammount):
 	if energy <= 0:
-		Signals.EnergyDepleted.emit()
+		Signals.EnergyDepleted.emit(score)
 	energy -= ammount
 	%EnergyBar.value = energy

@@ -57,11 +57,15 @@ func SpawnFallingKey(button_name: String, delay: float):
 
 
 func _on_music_player_finished() -> void:
-	var fixed_fk_output_arr = []
-	for array in fk_output_arr:
-		var sub_array = []
-		for item in array:
-			if not sub_array.has(item):
-				sub_array.append(item)
-		fixed_fk_output_arr.append(sub_array)
-	print(fixed_fk_output_arr)
+	if in_edit_mode:
+		var fixed_fk_output_arr = []
+		for array in fk_output_arr:
+			var sub_array = []
+			for item in array:
+				if not sub_array.has(item):
+					sub_array.append(item)
+			fixed_fk_output_arr.append(sub_array)
+		print(fixed_fk_output_arr)
+	else:
+		Variables.current_level_complete = true
+		get_tree().change_scene_to_file("res://scenes/shop.tscn")

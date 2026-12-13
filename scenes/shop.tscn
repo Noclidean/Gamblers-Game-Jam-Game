@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://ci55p5jwi8org"]
+
+[ext_resource type="Script" uid="uid://b0bg04vrv360w" path="res://scenes/shop.gd" id="1_lx5au"]
+
+[node name="Shop" type="Control" unique_id=34501240]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_lx5au")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1178384376]
+
+[node name="shop" type="RichTextLabel" parent="CanvasLayer" unique_id=2050788265]
+offset_left = 76.0
+offset_top = 343.0
+offset_right = 167.0
+offset_bottom = 383.0
+text = "SHOP"
+
+[node name="RangeUpgrade" type="Button" parent="CanvasLayer" unique_id=1192752403]
+unique_name_in_owner = true
+offset_left = 30.0
+offset_top = 429.0
+offset_right = 199.0
+offset_bottom = 545.0
+text = "Bigger Range"
+
+[node name="RangeUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/RangeUpgrade" unique_id=786896293]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 42.0
+offset_top = 121.0
+offset_right = 133.0
+offset_bottom = 161.0
+text = "0x range"
+
+[node name="NoteUpgrade" type="Button" parent="CanvasLayer" unique_id=1894877367]
+unique_name_in_owner = true
+offset_left = 243.0
+offset_top = 427.0
+offset_right = 412.0
+offset_bottom = 543.0
+text = "Less Notes"
+
+[node name="NoteUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/NoteUpgrade" unique_id=556058637]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 42.0
+offset_top = 121.0
+offset_right = 133.0
+offset_bottom = 161.0
+text = "0x range"
+
+[node name="ScoreUpgrade" type="Button" parent="CanvasLayer" unique_id=740351521]
+unique_name_in_owner = true
+offset_left = 454.0
+offset_top = 427.0
+offset_right = 623.0
+offset_bottom = 543.0
+text = "Higher Score Per Note"
+
+[node name="ScoreUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/ScoreUpgrade" unique_id=1999597726]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 42.0
+offset_top = 121.0
+offset_right = 133.0
+offset_bottom = 161.0
+text = "0x range"
+
+[node name="EnergyRetentionUpgrade" type="Button" parent="CanvasLayer" unique_id=1732453569]
+unique_name_in_owner = true
+offset_left = 661.0
+offset_top = 427.0
+offset_right = 830.0
+offset_bottom = 543.0
+text = "Less Energy Loss"
+
+[node name="EnergyRetentionUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/EnergyRetentionUpgrade" unique_id=137838521]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 42.0
+offset_top = 121.0
+offset_right = 133.0
+offset_bottom = 161.0
+text = "0x range"
+
+[node name="EnergyGainUpgrade" type="Button" parent="CanvasLayer" unique_id=1681533262]
+unique_name_in_owner = true
+offset_left = 862.0
+offset_top = 426.0
+offset_right = 1031.0
+offset_bottom = 542.0
+text = "More Energy Gain"
+
+[node name="EnergyGainUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/EnergyGainUpgrade" unique_id=788646600]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 42.0
+offset_top = 121.0
+offset_right = 133.0
+offset_bottom = 161.0
+text = "0x range"
+
+[node name="Next Round" type="Button" parent="CanvasLayer" unique_id=1147320983]
+offset_left = 851.0
+offset_top = 112.0
+offset_right = 1072.0
+offset_bottom = 222.0
+text = "Start Next Round"
+
+[node name="Money" type="RichTextLabel" parent="CanvasLayer" unique_id=31121960]
+unique_name_in_owner = true
+offset_left = 42.0
+offset_top = 76.0
+offset_right = 152.0
+offset_bottom = 116.0
+text = "Money: 0"
+
+[connection signal="pressed" from="CanvasLayer/RangeUpgrade" to="." method="_on_range_upgrade_pressed"]
+[connection signal="pressed" from="CanvasLayer/NoteUpgrade" to="." method="_on_note_upgrade_pressed"]
+[connection signal="pressed" from="CanvasLayer/ScoreUpgrade" to="." method="_on_score_upgrade_pressed"]
+[connection signal="pressed" from="CanvasLayer/EnergyRetentionUpgrade" to="." method="_on_energy_retention_upgrade_pressed"]
+[connection signal="pressed" from="CanvasLayer/EnergyGainUpgrade" to="." method="_on_energy_gain_upgrade_pressed"]
+[connection signal="pressed" from="CanvasLayer/Next Round" to="." method="_on_next_round_pressed"]

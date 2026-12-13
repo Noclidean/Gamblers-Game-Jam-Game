@@ -6,19 +6,24 @@ extends Node2D
 
 var falling_key_queue = []
 
-var hit_range: float = 200
+var hit_range: float = 200 * Variables.range_multiplier
 
-var miss_cost = 10
+var miss_cost = 50 * Variables.loss_multiplier
 
-var perfect_press_threshold: float = 30
-var great_press_threshold: float = 50
-var good_press_threshold: float = 80
-var decent_press_threshold: float = 100
+var perfect_press_threshold: float = 30 * Variables.range_multiplier
+var great_press_threshold: float = 50 * Variables.range_multiplier
+var good_press_threshold: float = 80 * Variables.range_multiplier
+var decent_press_threshold: float = 100 * Variables.range_multiplier
 
-var perfect_press_score = 250
-var great_press_score = 100
-var good_press_score = 50
-var decent_press_score = 20
+var perfect_press_score = 250 * Variables.score_multiplier
+var great_press_score = 100 * Variables.score_multiplier
+var good_press_score = 50 * Variables.score_multiplier
+var decent_press_score = 20 * Variables.score_multiplier
+
+var perfect_press_energy = 50 * Variables.gain_multiplier
+var great_press_energy = 30 * Variables.gain_multiplier
+var good_press_energy = 20 * Variables.gain_multiplier
+var decent_press_energy = 5 * Variables.gain_multiplier
 
 func _ready() -> void:
 	Signals.CreateFallingKey.connect(CreateFallingKey)
@@ -54,28 +59,28 @@ func _process(delta: float) -> void:
 					Signals.IncrementScore.emit(perfect_press_score)
 					Signals.IncrementCombo.emit()
 					@warning_ignore("integer_division")
-					Signals.IncreaseEnergy.emit((perfect_press_score/5))
+					Signals.IncreaseEnergy.emit((perfect_press_energy))
 					press_score_text = "PERFECT"
 				#great
 				elif distance_from_pass < great_press_threshold:
 					Signals.IncrementScore.emit(great_press_score)
 					Signals.IncrementCombo.emit()
 					@warning_ignore("integer_division")
-					Signals.IncreaseEnergy.emit((great_press_score/5))
+					Signals.IncreaseEnergy.emit((great_press_energy))
 					press_score_text = "GREAT"
 				#good
 				elif distance_from_pass < good_press_threshold:
 					Signals.IncrementScore.emit(good_press_score)
 					Signals.IncrementCombo.emit()
 					@warning_ignore("integer_division")
-					Signals.IncreaseEnergy.emit((good_press_score/5))
+					Signals.IncreaseEnergy.emit((good_press_energy))
 					press_score_text = "GOOD"
 				#decent
 				elif distance_from_pass < decent_press_threshold:
 					Signals.IncrementScore.emit(decent_press_score)
 					Signals.IncrementCombo.emit()
 					@warning_ignore("integer_division")
-					Signals.IncreaseEnergy.emit((decent_press_score/5))
+					Signals.IncreaseEnergy.emit((decent_press_energy))
 					press_score_text = "DECENT"
 				#miss
 				else:
