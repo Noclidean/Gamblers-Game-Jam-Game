@@ -107,9 +107,17 @@ offset_right = 1148.0
 offset_bottom = 33.0
 text = "Main Menu"
 
+[node name="Seceret Level" type="Button" parent="CanvasLayer" unique_id=1890368135]
+offset_left = 277.0
+offset_top = 95.0
+offset_right = 310.0
+offset_bottom = 126.0
+text = "GO"
+
 [connection signal="pressed" from="CanvasLayer/1st Level" to="." method="_on_1st_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/2nd Level" to="." method="_on_2nd_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/3rd Level" to="." method="_on_3rd_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/4th Level" to="." method="_on_4th_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/5th Level" to="." method="_on_5th_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/Main Menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="CanvasLayer/Seceret Level" to="." method="_on_seceret_level_pressed"]

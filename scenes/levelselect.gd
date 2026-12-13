@@ -73,3 +73,10 @@ func _on_5th_level_pressed() -> void:
 
 func _on_main_menu_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+
+
+func _on_seceret_level_pressed() -> void:
+	if $CanvasLayer/TextEdit.text.to_lower() == "flower man":
+		Variables.level = "Flower_Man"
+		reset_variables()
+		get_tree().change_scene_to_file("res://scenes/shop.tscn")

@@ -47,4 +47,10 @@ environment = SubResource("Environment_6rjae")
 
 [node name="LevelEditor" parent="." unique_id=1961364419 instance=ExtResource("3_76tbs")]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1296744663]
+offset_left = -171.0
+offset_top = 249.0
+offset_right = 185.0
+offset_bottom = 311.0
+
 [node name="GameManager" parent="." unique_id=264270461 instance=ExtResource("4_v3s8w")]

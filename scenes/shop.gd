@@ -116,6 +116,14 @@ func _on_next_round_pressed() -> void:
 		match Variables.level:
 			"RUZH3D":
 				Variables.first_level = true
+			"In The Hall":
+				Variables.second_level = true
+			"Alla Turca":
+				Variables.third_level = true
+			"March":
+				Variables.fourth_level = true
+			"I HATE AIR CONDITIONING":
+				Variables.fifth_level = true
 			
 		get_tree().change_scene_to_file("res://scenes/levelselect.tscn")
 	else:
