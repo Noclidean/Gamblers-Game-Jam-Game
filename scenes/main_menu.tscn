@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://djnhd8wrowqin"]
+
+[ext_resource type="Script" uid="uid://1w1a23umqwa0" path="res://main_menu.gd" id="1_l6cm7"]
+
+[node name="MainMenu" type="Control" unique_id=1119312977]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_l6cm7")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=82987066]
+
+[node name="Start" type="Button" parent="CanvasLayer" unique_id=1893010383]
+offset_left = 401.0
+offset_top = 307.0
+offset_right = 715.0
+offset_bottom = 380.0
+text = "START"
+
+[node name="Quit" type="Button" parent="CanvasLayer" unique_id=522953397]
+offset_left = 403.0
+offset_top = 409.0
+offset_right = 717.0
+offset_bottom = 482.0
+text = "QUIT"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=603326788]
+offset_left = 350.0
+offset_top = 93.0
+offset_right = 915.0
+offset_bottom = 201.0
+theme_override_font_sizes/normal_font_size = 53
+text = "BEAT-SIMULATOR"
+
+[connection signal="pressed" from="CanvasLayer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/Quit" to="." method="_on_quit_pressed"]

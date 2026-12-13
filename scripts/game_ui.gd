@@ -28,7 +28,7 @@ func ResetCombo():
 	%ComboLabel.text = "0X Combo"
 
 func IncreaseEnergy(ammount):
-	energy += ammount
+	energy = clamp(0, (energy + ammount), max_energy)
 	%EnergyBar.value = energy
 	
 func DecreaseEnergy(ammount):
