@@ -1,6 +1,220 @@
 [gd_scene format=3 uid="uid://ci55p5jwi8org"]
 
 [ext_resource type="Script" uid="uid://b0bg04vrv360w" path="res://scenes/shop.gd" id="1_lx5au"]
+[ext_resource type="Theme" uid="uid://bggnlr8xscw45" path="res://themes/button.tres" id="2_032fp"]
+[ext_resource type="FontFile" uid="uid://bgguipftf4kjk" path="res://fonts/Kenia-Regular.ttf" id="3_2fc2m"]
+[ext_resource type="StyleBox" uid="uid://da41gs88ljago" path="res://themes/buttoncolor.tres" id="4_8r1wq"]
+[ext_resource type="StyleBox" uid="uid://cn7knddbubtwj" path="res://themes/buttonpressed.tres" id="5_ajxib"]
+[ext_resource type="StyleBox" uid="uid://dkh4txtrkelgx" path="res://themes/buttonhover.tres" id="6_y6sft"]
+[ext_resource type="StyleBox" uid="uid://dr1t5d45o3wnr" path="res://themes/buttondisabled.tres" id="7_m4ofw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ajxib"]
+bg_color = Color(0.5137255, 0.4509804, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1v8qu"]
+bg_color = Color(0.23557462, 0.0815112, 0.36542806, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44xle"]
+bg_color = Color(0.27668548, 0.240092, 0.56028485, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_24it5"]
+bg_color = Color(0.5137255, 0.4509804, 1, 0.52156866)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y6sft"]
+bg_color = Color(0.52156866, 1, 0.4509804, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mqwv"]
+bg_color = Color(0.06388575, 0.16253604, 0.049330782, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gobkm"]
+bg_color = Color(0.18284017, 0.38019773, 0.15372184, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j14q8"]
+bg_color = Color(0.52156866, 1, 0.4509804, 0.52156866)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m4ofw"]
+bg_color = Color(1, 0.4509804, 0.88235295, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5u241"]
+bg_color = Color(0.21915743, 0.07648653, 0.21915743, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pqync"]
+bg_color = Color(0.3625433, 0.17038865, 0.4149491, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yuijs"]
+bg_color = Color(0.88235295, 0.4509804, 1, 0.52156866)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_heatd"]
+bg_color = Color(0.9254902, 0.58431375, 0.23137255, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aa4hd"]
+bg_color = Color(0.27859244, 0.16251387, 0.11714983, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_68utx"]
+bg_color = Color(0.66566885, 0.41490117, 0.12666246, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ru2r1"]
+bg_color = Color(0.9254902, 0.58431375, 0.14901961, 0.52156866)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+anti_aliasing_size = 0.399
 
 [node name="Shop" type="Control" unique_id=34501240]
 layout_mode = 3
@@ -12,11 +226,15 @@ script = ExtResource("1_lx5au")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1178384376]
 
 [node name="shop" type="RichTextLabel" parent="CanvasLayer" unique_id=2050788265]
-offset_left = 76.0
-offset_top = 343.0
-offset_right = 167.0
-offset_bottom = 383.0
-text = "SHOP"
+offset_left = -2.0
+offset_top = 90.0
+offset_right = 489.0
+offset_bottom = 388.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/normal_font = ExtResource("3_2fc2m")
+theme_override_font_sizes/normal_font_size = 134
+text = " 
+ SHOP"
 
 [node name="RangeUpgrade" type="Button" parent="CanvasLayer" unique_id=1192752403]
 unique_name_in_owner = true
@@ -24,16 +242,48 @@ offset_left = 30.0
 offset_top = 429.0
 offset_right = 199.0
 offset_bottom = 545.0
+theme = ExtResource("2_032fp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_2fc2m")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = ExtResource("4_8r1wq")
+theme_override_styles/pressed = ExtResource("5_ajxib")
+theme_override_styles/hover = ExtResource("6_y6sft")
+theme_override_styles/disabled = ExtResource("7_m4ofw")
 text = "Bigger Range"
 
 [node name="RangeUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/RangeUpgrade" unique_id=786896293]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 42.0
+offset_left = 57.0
 offset_top = 121.0
-offset_right = 133.0
+offset_right = 148.0
 offset_bottom = 161.0
-text = "0x range"
+text = "Lvl: 1
+"
+
+[node name="RangeCost" type="RichTextLabel" parent="CanvasLayer/RangeUpgrade" unique_id=795869228]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_top = -35.0
+offset_right = 186.0
+offset_bottom = 5.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Costs: 0"
+
+[node name="Error" type="RichTextLabel" parent="CanvasLayer/RangeUpgrade" unique_id=449483403]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 108.0
+offset_right = 267.09967
+offset_bottom = 163.71286
+rotation = -0.6143559
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/normal_font_size = 33
+text = "Not Enough Money"
 
 [node name="NoteUpgrade" type="Button" parent="CanvasLayer" unique_id=1894877367]
 unique_name_in_owner = true
@@ -41,16 +291,45 @@ offset_left = 243.0
 offset_top = 427.0
 offset_right = 412.0
 offset_bottom = 543.0
+theme = ExtResource("2_032fp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_44xle")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_24it5")
 text = "Less Notes"
 
 [node name="NoteUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/NoteUpgrade" unique_id=556058637]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 42.0
-offset_top = 121.0
-offset_right = 133.0
-offset_bottom = 161.0
-text = "0x range"
+offset_left = 58.0
+offset_top = 122.0
+offset_right = 149.0
+offset_bottom = 162.0
+text = "Lvl: 1"
+
+[node name="NoteCost" type="RichTextLabel" parent="CanvasLayer/NoteUpgrade" unique_id=1588635236]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = -37.0
+offset_right = 190.0
+offset_bottom = 3.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Costs: 0"
+
+[node name="Error" type="RichTextLabel" parent="CanvasLayer/NoteUpgrade" unique_id=324763868]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 108.0
+offset_right = 267.09967
+offset_bottom = 163.71286
+rotation = -0.6143559
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/normal_font_size = 33
+text = "Not Enough Money"
 
 [node name="ScoreUpgrade" type="Button" parent="CanvasLayer" unique_id=740351521]
 unique_name_in_owner = true
@@ -58,16 +337,47 @@ offset_left = 454.0
 offset_top = 427.0
 offset_right = 623.0
 offset_bottom = 543.0
+theme = ExtResource("2_032fp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_2fc2m")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_y6sft")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7mqwv")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gobkm")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_j14q8")
 text = "Higher Score Per Note"
 
 [node name="ScoreUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/ScoreUpgrade" unique_id=1999597726]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 42.0
-offset_top = 121.0
-offset_right = 133.0
-offset_bottom = 161.0
-text = "0x range"
+offset_left = 63.0
+offset_top = 120.0
+offset_right = 154.0
+offset_bottom = 160.0
+text = "Lvl: 1"
+
+[node name="ScoreCost" type="RichTextLabel" parent="CanvasLayer/ScoreUpgrade" unique_id=1705712327]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = -39.0
+offset_right = 190.0
+offset_bottom = 1.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Costs: 0"
+
+[node name="Error" type="RichTextLabel" parent="CanvasLayer/ScoreUpgrade" unique_id=751723109]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 108.0
+offset_right = 267.09967
+offset_bottom = 163.71286
+rotation = -0.6143559
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/normal_font_size = 33
+text = "Not Enough Money"
 
 [node name="EnergyRetentionUpgrade" type="Button" parent="CanvasLayer" unique_id=1732453569]
 unique_name_in_owner = true
@@ -75,16 +385,46 @@ offset_left = 661.0
 offset_top = 427.0
 offset_right = 830.0
 offset_bottom = 543.0
+theme = ExtResource("2_032fp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 21
+theme_override_styles/normal = SubResource("StyleBoxFlat_m4ofw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5u241")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pqync")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_yuijs")
 text = "Less Energy Loss"
 
 [node name="EnergyRetentionUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/EnergyRetentionUpgrade" unique_id=137838521]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 42.0
+offset_left = 63.0
 offset_top = 121.0
-offset_right = 133.0
+offset_right = 154.0
 offset_bottom = 161.0
-text = "0x range"
+text = "Lvl: 1"
+
+[node name="ElossCost" type="RichTextLabel" parent="CanvasLayer/EnergyRetentionUpgrade" unique_id=1064062788]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 4.0
+offset_top = -36.0
+offset_right = 190.0
+offset_bottom = 4.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Costs: 0"
+
+[node name="Error" type="RichTextLabel" parent="CanvasLayer/EnergyRetentionUpgrade" unique_id=1051564862]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 108.0
+offset_right = 267.09967
+offset_bottom = 163.71286
+rotation = -0.6143559
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/normal_font_size = 33
+text = "Not Enough Money"
 
 [node name="EnergyGainUpgrade" type="Button" parent="CanvasLayer" unique_id=1681533262]
 unique_name_in_owner = true
@@ -92,18 +432,49 @@ offset_left = 862.0
 offset_top = 426.0
 offset_right = 1031.0
 offset_bottom = 542.0
+theme = ExtResource("2_032fp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 21
+theme_override_styles/normal = SubResource("StyleBoxFlat_heatd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aa4hd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_68utx")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ru2r1")
 text = "More Energy Gain"
 
 [node name="EnergyGainUpgradeLabel" type="RichTextLabel" parent="CanvasLayer/EnergyGainUpgrade" unique_id=788646600]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 42.0
-offset_top = 121.0
-offset_right = 133.0
-offset_bottom = 161.0
-text = "0x range"
+offset_left = 66.0
+offset_top = 122.0
+offset_right = 157.0
+offset_bottom = 162.0
+text = "Lvl: 1"
+
+[node name="EgainCost" type="RichTextLabel" parent="CanvasLayer/EnergyGainUpgrade" unique_id=1843713224]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 5.0
+offset_top = -38.0
+offset_right = 188.0
+offset_bottom = 2.0
+theme_override_font_sizes/normal_font_size = 37
+text = "Costs: 0"
+
+[node name="Error" type="RichTextLabel" parent="CanvasLayer/EnergyGainUpgrade" unique_id=568792370]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 108.0
+offset_right = 267.09967
+offset_bottom = 163.71286
+rotation = -0.6143559
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/normal_font_size = 33
+text = "Not Enough Money"
 
 [node name="Next Round" type="Button" parent="CanvasLayer" unique_id=1147320983]
+unique_name_in_owner = true
 offset_left = 851.0
 offset_top = 112.0
 offset_right = 1072.0
@@ -112,11 +483,24 @@ text = "Start Next Round"
 
 [node name="Money" type="RichTextLabel" parent="CanvasLayer" unique_id=31121960]
 unique_name_in_owner = true
-offset_left = 42.0
-offset_top = 76.0
-offset_right = 152.0
-offset_bottom = 116.0
-text = "Money: 0"
+offset_left = 21.0
+offset_top = 11.0
+offset_right = 213.0
+offset_bottom = 84.0
+theme_override_colors/default_color = Color(1, 1, 0.45882353, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 14
+theme_override_fonts/normal_font = ExtResource("3_2fc2m")
+theme_override_font_sizes/normal_font_size = 29
+text = " 
+ Money: 0"
+
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="CanvasLayer" unique_id=88089427]
+oversampling_override = 1.0
+title = "Are You Sure?"
+position = Vector2i(369, 218)
+size = Vector2i(324, 106)
+dialog_text = "Quiting will erase current level progress"
 
 [connection signal="pressed" from="CanvasLayer/RangeUpgrade" to="." method="_on_range_upgrade_pressed"]
 [connection signal="pressed" from="CanvasLayer/NoteUpgrade" to="." method="_on_note_upgrade_pressed"]
@@ -124,3 +508,4 @@ text = "Money: 0"
 [connection signal="pressed" from="CanvasLayer/EnergyRetentionUpgrade" to="." method="_on_energy_retention_upgrade_pressed"]
 [connection signal="pressed" from="CanvasLayer/EnergyGainUpgrade" to="." method="_on_energy_gain_upgrade_pressed"]
 [connection signal="pressed" from="CanvasLayer/Next Round" to="." method="_on_next_round_pressed"]
+[connection signal="confirmed" from="CanvasLayer/ConfirmationDialog" to="." method="_on_confirmation_dialog_confirmed"]

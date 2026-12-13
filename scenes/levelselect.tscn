@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://dg7diebspxlr6"]
+
+[ext_resource type="Script" uid="uid://cxlp1o1i2b6dj" path="res://scenes/levelselect.gd" id="1_4kdbh"]
+[ext_resource type="Texture2D" uid="uid://bfbopust0hdvi" path="res://textures/level select.png" id="2_nqy8e"]
+[ext_resource type="Theme" uid="uid://bggnlr8xscw45" path="res://themes/button.tres" id="3_6rap8"]
+
+[node name="LevelSelect" type="Control" unique_id=113053278]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4kdbh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1721324721]
+texture_filter = 3
+position = Vector2(578, 323.99997)
+scale = Vector2(2.401, 2.404)
+texture = ExtResource("2_nqy8e")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=687591940]
+
+[node name="TextEdit" type="TextEdit" parent="CanvasLayer" unique_id=168738426]
+offset_left = 39.0
+offset_top = 95.0
+offset_right = 274.0
+offset_bottom = 130.0
+theme = ExtResource("3_6rap8")
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 14
+text = "Mlower Fan"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/TextEdit" unique_id=477284178]
+layout_mode = 0
+offset_left = -2.0
+offset_top = -81.0
+offset_right = 228.0
+offset_bottom = 5.0
+theme_override_colors/default_color = Color(0.92941177, 0.91764706, 0.6666667, 1)
+theme_override_colors/font_outline_color = Color(0.15294118, 0.11764706, 0.24705882, 1)
+theme_override_constants/outline_size = 15
+theme_override_font_sizes/normal_font_size = 33
+text = "
+ SECERET LEVELS"
+horizontal_alignment = 1
+
+[node name="1st Level" type="Button" parent="CanvasLayer" unique_id=995859716]
+unique_name_in_owner = true
+offset_left = 80.0
+offset_top = 314.0
+offset_right = 163.0
+offset_bottom = 396.0
+theme = ExtResource("3_6rap8")
+theme_override_colors/font_color = Color(0.8745098, 0.07450981, 0.8745098, 1)
+text = "RUZH3D"
+
+[node name="2nd Level" type="Button" parent="CanvasLayer" unique_id=445265760]
+unique_name_in_owner = true
+offset_left = 404.0
+offset_top = 319.0
+offset_right = 487.0
+offset_bottom = 401.0
+theme = ExtResource("3_6rap8")
+theme_override_colors/font_color = Color(0.48235294, 0.18039216, 0.3019608, 1)
+theme_override_font_sizes/font_size = 14
+text = "Hall of the 
+Mountain King"
+
+[node name="3rd Level" type="Button" parent="CanvasLayer" unique_id=457248237]
+unique_name_in_owner = true
+offset_left = 565.0
+offset_top = 77.0
+offset_right = 648.0
+offset_bottom = 159.0
+theme = ExtResource("3_6rap8")
+text = "Alla 
+Turca"
+
+[node name="4th Level" type="Button" parent="CanvasLayer" unique_id=218761879]
+unique_name_in_owner = true
+offset_left = 615.0
+offset_top = 562.0
+offset_right = 698.0
+offset_bottom = 644.0
+theme = ExtResource("3_6rap8")
+theme_override_colors/font_color = Color(0.8136905, 0, 0.07500491, 1)
+text = "MARCH"
+
+[node name="5th Level" type="Button" parent="CanvasLayer" unique_id=1995612874]
+unique_name_in_owner = true
+offset_left = 924.0
+offset_top = 288.0
+offset_right = 1009.0
+offset_bottom = 370.0
+theme = ExtResource("3_6rap8")
+theme_override_colors/font_color = Color(0.28235295, 0.34117648, 0.5137255, 1)
+theme_override_font_sizes/font_size = 15
+text = "I HATE AIR 
+CONDITIONING"
+
+[node name="Main Menu" type="Button" parent="CanvasLayer" unique_id=245123993]
+offset_left = 1052.0
+offset_top = 2.0
+offset_right = 1148.0
+offset_bottom = 33.0
+text = "Main Menu"
+
+[connection signal="pressed" from="CanvasLayer/1st Level" to="." method="_on_1st_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/2nd Level" to="." method="_on_2nd_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/3rd Level" to="." method="_on_3rd_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/4th Level" to="." method="_on_4th_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/5th Level" to="." method="_on_5th_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/Main Menu" to="." method="_on_main_menu_pressed"]

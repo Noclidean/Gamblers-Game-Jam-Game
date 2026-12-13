@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://bggnlr8xscw45"]
+
+[ext_resource type="FontFile" uid="uid://bgguipftf4kjk" path="res://fonts/Kenia-Regular.ttf" id="1_dpjbf"]
+
+[resource]
+default_font = ExtResource("1_dpjbf")
+default_font_size = 24

@@ -8,7 +8,7 @@ var falling_key_queue = []
 
 var hit_range: float = 200 * Variables.range_multiplier
 
-var miss_cost = 50 * Variables.loss_multiplier
+var miss_cost = 30 / Variables.loss_multiplier
 
 var perfect_press_threshold: float = 30 * Variables.range_multiplier
 var great_press_threshold: float = 50 * Variables.range_multiplier
@@ -20,10 +20,10 @@ var great_press_score = 100 * Variables.score_multiplier
 var good_press_score = 50 * Variables.score_multiplier
 var decent_press_score = 20 * Variables.score_multiplier
 
-var perfect_press_energy = 50 * Variables.gain_multiplier
-var great_press_energy = 30 * Variables.gain_multiplier
-var good_press_energy = 20 * Variables.gain_multiplier
-var decent_press_energy = 5 * Variables.gain_multiplier
+var perfect_press_energy = 15 * Variables.gain_multiplier
+var great_press_energy = 10 * Variables.gain_multiplier
+var good_press_energy = 5 * Variables.gain_multiplier
+var decent_press_energy = 1 * Variables.gain_multiplier
 
 func _ready() -> void:
 	Signals.CreateFallingKey.connect(CreateFallingKey)
@@ -46,7 +46,7 @@ func _process(delta: float) -> void:
 			Signals.ResetCombo.emit()
 			Signals.DecreaseEnergy.emit(miss_cost)
 			
-		if Input.is_action_just_pressed(key_name):
+		elif Input.is_action_just_pressed(key_name):
 			var key_to_pop = falling_key_queue.front()
 			
 			var distance_from_pass: int = abs(global_position.y - key_to_pop.global_position.y)
@@ -91,19 +91,26 @@ func _process(delta: float) -> void:
 				key_to_pop.queue_free()
 				
 				var st_inst = score_text.instantiate()
-				get_tree().get_root().call_deferred("add_child", st_inst)
+				var tree = get_tree()
+				if tree == null or tree.current_scene == null:
+					return
+				tree.current_scene.add_child.call_deferred(st_inst)
 				st_inst.SetTextInfo(press_score_text)
 				st_inst.global_position = global_position + Vector2(30, -20)
 	
 
 
 func CreateFallingKey(button_name: String):
-	if button_name == key_name:
-		var fk_inst = falling_key.instantiate()
-		get_tree().get_root().call_deferred("add_child",fk_inst)
-		fk_inst.Setup(position.x, self.frame + 4)
 	
-		falling_key_queue.append(fk_inst)
+	if button_name == key_name:
+		if randf()<(Variables.note_upgrade_level -1) * 0.125:
+			pass
+		else:
+			var fk_inst = falling_key.instantiate()
+			get_tree().current_scene.add_child.call_deferred(fk_inst)
+			fk_inst.Setup(position.x, self.frame + 4)
+			
+			falling_key_queue.append(fk_inst)
 
 
 func _on_random_spawn_timer_timeout() -> void:

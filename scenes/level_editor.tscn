@@ -7,4 +7,9 @@ script = ExtResource("1_ci1mn")
 
 [node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1902227392]
 
+[node name="Map" type="Sprite2D" parent="." unique_id=620969907]
+unique_name_in_owner = true
+texture_filter = 3
+scale = Vector2(2.401, 2.401)
+
 [connection signal="finished" from="MusicPlayer" to="." method="_on_music_player_finished"]

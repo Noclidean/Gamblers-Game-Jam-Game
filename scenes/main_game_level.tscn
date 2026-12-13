@@ -15,27 +15,27 @@ glow_enabled = true
 
 [node name="KeyListener" parent="." unique_id=1997452758 instance=ExtResource("1_4t15l")]
 z_index = 1
-position = Vector2(-433, 265)
+position = Vector2(-132, 265)
 region_rect = Rect2(0, 0, 64, 64)
 key_name = "left"
 
 [node name="Key Listener" parent="." unique_id=1476179162 instance=ExtResource("1_4t15l")]
 z_index = 1
-position = Vector2(-346, 265)
+position = Vector2(-45, 265)
 frame = 1
 region_rect = Rect2(64, 0, 64, 64)
 key_name = "down"
 
 [node name="Key Listener2" parent="." unique_id=721596453 instance=ExtResource("1_4t15l")]
 z_index = 1
-position = Vector2(-253, 265)
+position = Vector2(48, 265)
 frame = 2
 region_rect = Rect2(128, 0, 64, 64)
 key_name = "up"
 
 [node name="Key Listener3" parent="." unique_id=326156371 instance=ExtResource("1_4t15l")]
 z_index = 1
-position = Vector2(-160, 265)
+position = Vector2(141, 265)
 frame = 3
 region_rect = Rect2(192, 0, 64, 64)
 key_name = "right"
