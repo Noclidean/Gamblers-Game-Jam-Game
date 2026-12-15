@@ -3,7 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://ck5e7gbc4j2r2" path="res://scenes/key_listener.tscn" id="1_4t15l"]
 [ext_resource type="PackedScene" uid="uid://wgvjxx1tm3gd" path="res://scenes/game_ui.tscn" id="2_4t15l"]
 [ext_resource type="PackedScene" uid="uid://djks4o3degt4n" path="res://scenes/level_editor.tscn" id="3_76tbs"]
+[ext_resource type="AudioStream" uid="uid://b8o7pyhwtavgl" path="res://sounds/miss.wav" id="4_ixxwb"]
 [ext_resource type="PackedScene" uid="uid://bwh8bbcly7drd" path="res://scenes/game_manager.tscn" id="4_v3s8w"]
+[ext_resource type="Script" uid="uid://k4xbqi7bc14g" path="res://scenes/miss.gd" id="5_jm6xu"]
 
 [sub_resource type="Environment" id="Environment_6rjae"]
 background_mode = 3
@@ -52,5 +54,11 @@ offset_left = -171.0
 offset_top = 249.0
 offset_right = 185.0
 offset_bottom = 311.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1550888300]
+position = Vector2(1, 277)
+stream = ExtResource("4_ixxwb")
+volume_db = 4.026
+script = ExtResource("5_jm6xu")
 
 [node name="GameManager" parent="." unique_id=264270461 instance=ExtResource("4_v3s8w")]

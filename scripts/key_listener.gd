@@ -6,7 +6,7 @@ extends Node2D
 
 var falling_key_queue = []
 
-var hit_range: float = 200 * Variables.range_multiplier
+var hit_range: float = 120 * Variables.range_multiplier
 
 var miss_cost = 30 / Variables.loss_multiplier
 
