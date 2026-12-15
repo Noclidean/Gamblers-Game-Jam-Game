@@ -3,6 +3,9 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	init()
+
+func init():
 	if Variables.first_level == true:
 		%"2nd Level".disabled = false
 	else:
@@ -18,8 +21,11 @@ func _ready() -> void:
 		%"5th Level".disabled = false
 	else:
 		%"5th Level".disabled = true
-
-
+		
+	if Variables.fifth_level == true:
+		%"Seceret Code".visible = true
+	else:
+		%"Seceret Code".visible = false
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
@@ -80,3 +86,9 @@ func _on_seceret_level_pressed() -> void:
 		Variables.level = "Flower_Man"
 		reset_variables()
 		get_tree().change_scene_to_file("res://scenes/shop.tscn")
+	elif $CanvasLayer/TextEdit.text.to_lower() == "allofem":
+		Variables.second_level = true
+		Variables.third_level = true
+		Variables.fourth_level = true
+		Variables.fifth_level = true
+		init()

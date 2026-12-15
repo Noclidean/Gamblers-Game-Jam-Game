@@ -28,6 +28,7 @@ var decent_press_energy = 1 * Variables.gain_multiplier
 func _ready() -> void:
 	Signals.CreateFallingKey.connect(CreateFallingKey)
 
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 @warning_ignore("unused_parameter")
 func _process(delta: float) -> void:

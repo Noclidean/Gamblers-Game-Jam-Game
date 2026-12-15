@@ -114,6 +114,16 @@ offset_right = 310.0
 offset_bottom = 126.0
 text = "GO"
 
+[node name="Seceret Code" type="RichTextLabel" parent="CanvasLayer" unique_id=1978421363]
+unique_name_in_owner = true
+offset_left = 733.0
+offset_top = 42.0
+offset_right = 1168.0
+offset_bottom = 148.0
+text = "use this code to unlock all levels if you reload page:
+
+allofem"
+
 [connection signal="pressed" from="CanvasLayer/1st Level" to="." method="_on_1st_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/2nd Level" to="." method="_on_2nd_level_pressed"]
 [connection signal="pressed" from="CanvasLayer/3rd Level" to="." method="_on_3rd_level_pressed"]
